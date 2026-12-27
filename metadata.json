@@ -1,0 +1,6 @@
+{
+  "name": "Bangla 3D Animation Studio (Realistic Edition)",
+  "description": "Browser-based 3D animation studio for creating realistic Bengali scenes with procedural PBR worlds, waterways, buildings, vehicles, customizable characters, lip-sync acting, bilingual text-to-spawn commands, and cinematic camera cuts.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
